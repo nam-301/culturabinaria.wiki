@@ -6,7 +6,7 @@
 [Contenuti](#contenuti) <br />
  
 ## Che cos'è questo spazio?
-E' una specie di cartella condivisa: qui potremo aggiungere e modificare i materiali da usare durante i corsi di alfabetizzazione informatica per i richiedenti asilo ospiti a Rovereto. Lo scopo è di creare materiali che siano facilmente riutilizzabili, anche da qualcuno che non ha mai insegnato con noi o che vuole riporre un corso simile in altri contesti.
+E' una specie di cartella condivisa: qui potremo aggiungere e modificare i materiali da usare durante i corsi di alfabetizzazione informatica per i richiedenti asilo ospiti a Rovereto. Lo scopo è di creare materiali che siano facilmente riutilizzabili, anche da qualcuno che non ha mai insegnato con noi o che vuole riproporre un corso simile in altri contesti.
 
 :white_check_mark: Tutti possono contribuire aggiungendo e modificando i materiali! :tada: :tada: :tada:
 
