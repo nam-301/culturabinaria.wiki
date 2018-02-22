@@ -1,4 +1,3 @@
-# Info per gli insegnanti e i tutor
 [Che cos'è questo spazio?](#che-cos%C3%A8-questo-spazio) <br />
 [Perché GitHub e non Google Docs?](#perché-github-e-non-google-docs) <br />
 [Come faccio ad aggiungere o a modificare i file?](#come-faccio-ad-aggiungere-o-a-modificare-i-file) <br />
