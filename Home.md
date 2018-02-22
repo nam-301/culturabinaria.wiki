@@ -1,6 +1,6 @@
 # Info per gli insegnanti e i tutor
 [Che cos'è questo spazio?](#che-cos%C3%A8-questo-spazio) <br />
-[Perché GitHub e non Google Docs?](#perch%C3%A8-github-e-non-google-docs) <br />
+[Perché GitHub e non Google Docs?](#perché-github-e-non-google-docs) <br />
 [Come faccio ad aggiungere o a modificare i file?](#come-faccio-ad-aggiungere-o-a-modificare-i-file) <br />
 [Come si usa il markdown?](#come-si-usa-il-markdown) <br />
 [Contenuti](#contenuti) <br />
@@ -15,10 +15,9 @@ La tecnologia git che sta alla base di GitHub è lo strumento collaborativo per 
 
 L'idea è di sperimentare un po' per vedere come si concilia un progetto "sociale" come il nostro a una parte più tecnologica, senza dimenticarci del nostro scopo principale che è quello di avere un posto dove accedere e far accedere facilmente ai materiali :relaxed:
 
-
-
-
 ## Come faccio ad aggiungere o a modificare i file?
+
+Inanzitutto bisogna creare un account su GitHub.
 
 ### Per aggiungere un file dal vostro computer: 
 Andate nella cartella nella quale volete aggiungere il file e cliccate **Upload files**. Quando avete finito, andate in fondo alla pagina e cliccate sul bottone verde con scritto **Commit changes**. 
