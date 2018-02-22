@@ -1,19 +1,16 @@
-Welcome to the digital-literacy wiki!
-
 # Info per gli insegnanti e i tutor
 [Che cos'è questo spazio?](#che-cos%C3%A8-questo-spazio) <br />
 [Come faccio ad aggiungere o a modificare i file?](#come-faccio-ad-aggiungere-o-a-modificare-i-file) <br />
 [Come si usa il markdown?](#come-si-usa-il-markdown) <br />
 [Contenuti](#contenuti) <br />
  
-Che cos'è questo spazio?
------------------------------
+## Che cos'è questo spazio?
 E' una specie di cartella condivisa: qui potremo aggiungere e modificare i materiali da usare durante i corsi di alfabetizzazione informatica per i richiedenti asilo ospiti a Rovereto. 
 
 :white_check_mark:Tutti possono contribuire aggiungendo e modificando i materiali!
 
-Come faccio ad aggiungere o a modificare i file?
-------------------------------------------------
+## Come faccio ad aggiungere o a modificare i file?
+
 ### Per aggiungere un file dal vostro computer: 
 Andate nella cartella nella quale volete aggiungere il file e cliccate **Upload files**. Quando avete finito, andate in fondo alla pagina e cliccate sul bottone verde con scritto **Commit changes**. 
 
@@ -29,13 +26,10 @@ Per farlo, aprite il file che volete modificare e cliccate sulla **matita** (vic
 
 Quando volete cancellare un file, cliccate sull'immagine del cestino e poi fate sempre **Commit changes**! 
 
-Come si usa il markdown?
-------------------------------------------------
+## Come si usa il markdown?
 Se volete rendere i vostri semplici file .txt più belli, aggiungete al testo dei semplici elementi di [markdown](https://it.wikipedia.org/wiki/Markdown#Esempi) (per chi non sa ancora usarlo: ecco un esercizio di digital literacy in cui anche noi insegnanti impariamo qualcosa di nuovo! :mortar_board::wink:)
 
-Contenuti:
-------------------------
+## Contenuti
 [Qui](corso-base) potete trovare i materiali del corso **BASE** <br />
 [Qui](corso-avanzato) potete trovare i materiali del corso **AVANZATO** <br />
 [Qui](train-the-trainers) potete trovare i materiali del **TRAIN THE TRAINERS** <br />
-
