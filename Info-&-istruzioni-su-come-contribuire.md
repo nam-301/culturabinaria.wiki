@@ -30,7 +30,7 @@ L'idea è di sperimentare un po' per vedere come si concilia un progetto sociale
 
 4. Quando avete finito, andate in fondo alla pagina e cliccate sul bottone verde con scritto **Commit changes**. Questo salva i vostri cambiamenti. :warning: Quando si aggiunge un **file di testo**, è meglio che il file sia un semplice documento di testo con estensione **.txt** o, ancora meglio, **.md** (così che gli altri possano modificarlo facilmente: vedere [qui](#posso-modificare-un-file-esistente))
 
-4. Cercate in alto "Pull requests" e cliccate sul bottone verde **Create a pull request**. Questo passaggio serve per chiedere all'amministratore della cartella (nam-301) di incorporare le vostre modifiche.
+4. Cercate in alto "Pull requests" e cliccate sul bottone verde **New pull request**. Questo passaggio serve per chiedere all'amministratore della cartella (nam-301) di incorporare le vostre modifiche.
 
 ## Posso creare un file direttamente dal browser?
 Sì, ma solo se è un file di testo. 
