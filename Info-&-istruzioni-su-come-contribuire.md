@@ -37,14 +37,14 @@ Sì, ma solo se è un file di testo.
 
 Andate nella cartella nella quale volete aggiungere il file e cliccate **Create new file**. Date al file il nome che volete: è importante che il nome non contenga spazi e che aggiungiate l'estensione .md (per esempio: programma-corso.md). 
 
-Dopodichè, dovete fare sempre **Commit changes**, per salvare, e **Create a pull request**, per incorporare i cambiamenti.
+Dopodichè, dovete fare sempre **Commit changes**, per salvare, e **New pull request**, per incorporare i cambiamenti.
 
 ## Posso modificare un file esistente?
 Sì, ma solo se è un file di testo.
 
 Per farlo, aprite il file che volete modificare e cliccate in alto a destra sulla **matita**.
 
-Dopodichè, dovete fare sempre **Commit changes**, per salvare, e **Create a pull request**, per incorporare i cambiamenti.
+Dopodichè, dovete fare sempre **Commit changes**, per salvare, e **New pull request**, per incorporare i cambiamenti.
 
 ## Come si usa il markdown?
 Se volete rendere i vostri semplici file .txt più belli, aggiungete al testo dei semplici elementi di [markdown](https://it.wikipedia.org/wiki/Markdown#Esempi) (per chi non sa ancora usarlo: ecco un esercizio di digital literacy in cui anche noi insegnanti impariamo qualcosa di nuovo! :mortar_board: :wink:)
